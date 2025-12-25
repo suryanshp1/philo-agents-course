@@ -34,9 +34,10 @@ export class Preloader extends Scene
         this.load.atlas("turing", "characters/turing/atlas.png", "characters/turing/atlas.json"); 
         this.load.atlas("searle", "characters/searle/atlas.png", "characters/searle/atlas.json"); 
         this.load.atlas("chomsky", "characters/chomsky/atlas.png", "characters/chomsky/atlas.json"); 
-        this.load.atlas("dennett", "characters/dennett/atlas.png", "characters/dennett/atlas.json"); 
-        this.load.atlas("miguel", "characters/miguel/atlas.png", "characters/miguel/atlas.json"); 
-        this.load.atlas("paul", "characters/paul/atlas.png", "characters/paul/atlas.json"); 
+        this.load.atlas("dennett", "characters/dennett/atlas.png", "characters/dennett/atlas.json");
+        // Placeholder sprites for new philosophers (reusing existing character sprites until custom assets are created)
+        this.load.atlas("osho", "characters/searle/atlas.png", "characters/searle/atlas.json"); // Using Searle sprite as placeholder
+        this.load.atlas("krishnamurti", "characters/chomsky/atlas.png", "characters/chomsky/atlas.json"); // Using Chomsky sprite as placeholder 
     }
 
     create ()

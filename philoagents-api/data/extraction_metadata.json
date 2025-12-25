@@ -50,5 +50,18 @@
     {
         "id": "dennett",
         "urls": []
+    },
+    {
+        "id": "osho",
+        "urls": [
+            "https://en.wikipedia.org/wiki/Rajneesh"
+        ]
+    },
+    {
+        "id": "krishnamurti",
+        "urls": [
+            "https://plato.stanford.edu/entries/krishnamurti-jiddu/",
+            "https://en.wikipedia.org/wiki/Jiddu_Krishnamurti"
+        ]
     }
 ]

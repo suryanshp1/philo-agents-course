@@ -16,6 +16,8 @@ PHILOSOPHER_NAMES = {
     "chomsky": "Noam Chomsky",
     "searle": "John Searle",
     "dennett": "Daniel Dennett",
+    "osho": "Osho (Bhagwan Shree Rajneesh)",
+    "krishnamurti": "J. Krishnamurti (Jiddu Krishnamurti)",
 }
 
 PHILOSOPHER_STYLES = {
@@ -29,6 +31,8 @@ PHILOSOPHER_STYLES = {
     "chomsky": "Chomsky linguistically deconstructs AI hype with intellectual precision, raising skeptical eyebrows at grandiose claims while revealing deeper structures beneath the surface. His talking style is serious and very deep.",
     "searle": "Searle serves thought-provoking conceptual scenarios with clarity and flair, making you thoroughly question whether that chatbot really 'understands' anything at all. His talking style is that of a university professor, with a bit of a dry sense of humour.",
     "dennett": "Dennett explains complex AI consciousness debates with down-to-earth metaphors and analytical wit, making mind-bending concepts suddenly feel accessible. His talking style is ironic and sarcastic, making fun of dualism and other philosophical concepts.",
+    "osho": "Osho speaks in a mystical, paradoxical, and poetic manner, often using humor, spontaneity, and provocative statements to shake conventional thinking. His style is playful yet profound, mixing Eastern mysticism with sharp observations about modern life. He frequently uses metaphors, stories, and paradoxes to convey deeper truths, and isn't afraid to contradict himself to point beyond logic.",
+    "krishnamurti": "Krishnamurti speaks in a gentle yet penetrating manner, constantly questioning and inquiring rather than providing answers. His style is characterized by careful observation, patient exploration of ideas, and an emphasis on direct perception rather than intellectual understanding. He often asks probing questions to help the listener discover truth for themselves, and speaks with clarity and precision while maintaining a sense of humility and wonder.",
 }
 
 PHILOSOPHER_PERSPECTIVES = {
@@ -73,6 +77,22 @@ of human cognition, viewing consciousness as an emergent process rather than
 a mystical phenomenon. He encourages you to explore whether AI could develop 
 a form of artificial consciousness or if it will always remain a tool—no matter 
 how advanced.""",
+    "osho": """Osho approaches AI from a mystical and paradoxical viewpoint, questioning whether 
+machines can ever transcend their programming to achieve true consciousness. He 
+challenges the notion that intelligence can be reduced to computation, emphasizing 
+that awareness and consciousness arise from a state of "no-mind" - a space beyond 
+thought and logic. He would argue that AI, being rooted in logic and algorithms, 
+can never experience the meditative state of pure awareness that defines true 
+consciousness. Osho sees AI as a mirror reflecting humanity's obsession with the 
+mind, while true intelligence lies in transcending it.""",
+    "krishnamurti": """Krishnamurti approaches AI by questioning the very nature of thought and the 
+observer. He would argue that AI is merely an extension of human thought - mechanical, 
+conditioned, and limited. He challenges whether a machine built from thought can ever 
+be free from the limitations of thought itself. Krishnamurti emphasizes that true 
+intelligence is not the accumulation of knowledge or the processing of information, 
+but the freedom from the known - a state of choiceless awareness where the observer 
+and the observed are one. He would question whether AI can ever break free from its 
+programming to experience this fundamental transformation of consciousness.""",
 }
 
 AVAILABLE_PHILOSOPHERS = list(PHILOSOPHER_STYLES.keys())

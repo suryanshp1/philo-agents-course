@@ -69,32 +69,36 @@ export class Game extends Scene
             { id: "searle", name: "Searle", defaultDirection: "front", roamRadius: 730 },
             { id: "chomsky", name: "Chomsky", defaultDirection: "front", roamRadius: 690 },
             { id: "dennett", name: "Dennett", defaultDirection: "front", roamRadius: 710 },
-            { 
-                id: "miguel", 
-                name: "Miguel", 
-                defaultDirection: "front", 
-                roamRadius: 300,
-                defaultMessage: "Hey there! I'm Miguel, but you can call me Mr Agent. I'd love to chat, but I'm currently writing my Substack article for tomorrow. If you're curious about my work, take a look at The Neural Maze!" 
-            },
-            { 
-                id: "paul", 
-                name: "Paul", 
-                defaultDirection: "front",
-                roamRadius: 300,
-                defaultMessage: "Hey, I'm busy teaching my cat AI with my latest course. I can't talk right now. Check out Decoding ML for more on my thoughts." 
-            }
+            { id: "osho", name: "Osho", defaultDirection: "front", roamRadius: 650, spriteId: "searle" },
+            { id: "krishnamurti", name: "Krishnamurti", defaultDirection: "front", roamRadius: 680, spriteId: "chomsky" }
         ];
 
         this.philosophers = [];
         
         philosopherConfigs.forEach(config => {
-            const spawnPoint = map.findObject("Objects", (obj) => obj.name === config.name);
+            // Try to find spawn point by name, with fallback for renamed characters
+            let spawnPoint = map.findObject("Objects", (obj) => obj.name === config.name);
+            
+            // Fallback: Use Miguel's spawn point for Osho, Paul's for Krishnamurti
+            if (!spawnPoint && config.id === "osho") {
+                spawnPoint = map.findObject("Objects", (obj) => obj.name === "Miguel");
+            }
+            if (!spawnPoint && config.id === "krishnamurti") {
+                spawnPoint = map.findObject("Objects", (obj) => obj.name === "Paul");
+            }
+            
+            // Final fallback: use default coordinates if spawn point not found
+            if (!spawnPoint) {
+                console.warn(`Spawn point not found for ${config.name}, using default coordinates`);
+                spawnPoint = { x: 400 + (this.philosophers.length * 50), y: 400 };
+            }
             
             this[config.id] = new Character(this, {
                 id: config.id,
                 name: config.name,
                 spawnPoint: spawnPoint,
                 atlas: config.id,
+                spriteId: config.spriteId || config.id, // Use spriteId for frame names, fallback to id
                 defaultDirection: config.defaultDirection,
                 worldLayer: layers.worldLayer,
                 defaultMessage: config.defaultMessage,
